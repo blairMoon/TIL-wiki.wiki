@@ -1,4 +1,4 @@
-Welcome to the daily_readme wiki!
+
 ## 8.10 - css 복습
 
 ### 1. css 우선순위에 대하여 (cascading) - 캐스케이딩
